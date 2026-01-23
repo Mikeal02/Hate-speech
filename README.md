@@ -1,4 +1,5 @@
 # 🛡️ Hate Speech Detection System
+![Lnading Page] ()
  Real-Time NLP Classification • ML-Powered • Production-Ready
 
  A modern, end-to-end machine learning web application that detects hate speech in user-provided text with high accuracy.
