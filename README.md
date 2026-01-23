@@ -1,11 +1,11 @@
 # 🛡️ Hate Speech Detection System
-## Real-Time NLP Classification • ML-Powered • Production-Ready
+ Real-Time NLP Classification • ML-Powered • Production-Ready
 
-A modern, end-to-end machine learning web application that detects hate speech in user-provided text with high accuracy.
-Built with a clean Flask API, an interactive frontend, and a trained NLP classification model — designed for real-world content moderation scenarios.
+ A modern, end-to-end machine learning web application that detects hate speech in user-provided text with high accuracy.
+ Built with a clean Flask API, an interactive frontend, and a trained NLP classification model — designed for real-world content moderation scenarios. 
 ---
 
-## 🌐 Live Demo: https://hate-speech-detectionv2.onrender.com
+### 🌐 Live Demo: https://hate-speech-detectionv2.onrender.com
 
 <!-- 🎥 GIF PLACEHOLDER Add a short demo GIF here showing text input → prediction result Recommended size: 800×400 -->
 ---
