@@ -1,112 +1,156 @@
-# Hate Speech Detector
+# 🛡️ Hate Speech Detection System
+## Real-Time NLP Classification • ML-Powered • Production-Ready
 
-A **lightweight web application** that classifies text input as hate speech or not using a trained machine learning model.  
-This app features a clean **frontend interface**, a **Flask backend API**, and delivers **real-time predictions** directly in the browser — making it practical for content moderation and NLP demos.
+A modern, end-to-end machine learning web application that detects hate speech in user-provided text with high accuracy.
+Built with a clean Flask API, an interactive frontend, and a trained NLP classification model — designed for real-world content moderation scenarios.
+---
 
-Live Demo: 🧪 https://hate-speech-detectionv2.onrender.com
+## 🌐 Live Demo: https://hate-speech-detectionv2.onrender.com
+
+<!-- 🎥 GIF PLACEHOLDER Add a short demo GIF here showing text input → prediction result Recommended size: 800×400 -->
+---
+
+## ✨ Why This Project Exists
+
+Hate speech moderation is one of the most practical and challenging problems in natural language processing.
+Language is messy, emotional, and ambiguous — which makes automated detection both difficult and fascinating.
+
+This project demonstrates how to:
+
+- Train and evaluate an NLP classification model
+
+- Serve ML predictions through a production-style backend
+
+- Connect a real-time web interface to an ML system
+
+- Deploy the entire pipeline for public access
+
+It’s not just a model — it’s a complete ML product.
+
+## ⚙️ Core Features
+
+- 🔍 Real-time text classification
+
+- 🤖 Machine learning–based hate speech detection
+
+- 🌐 Interactive web interface
+
+- 🧠 ~94% test accuracy on the evaluation dataset
+
+- 🚀 Deployment-ready architecture
+
+<!-- 🖼️ IMAGE PLACEHOLDER Add a UI screenshot highlighting prediction results -->
 
 ---
 
-## 🚀 Project Summary
+## 🧠 System Architecture (High Level)
 
-Hate speech detection is a classic natural language processing (NLP) task where the goal is to identify abusive or harmful language in user-generated text. This project combines a trained classification model with a web app that allows users to input text and receive instant predictions.
+- User submits text from the web interface
 
-The system demonstrates:
-- **Python backend (Flask)** for model serving  
-- **Machine learning classification** for hate speech detection  
-- **Web frontend** for user interaction  
-- **Deployment-ready structure** for real usage
+- Flask backend receives and processes the request
 
-This is a great portfolio piece for anyone aiming for roles in backend engineering, AI/ML, or full-stack design.
+- Trained ML model analyzes linguistic patterns
+
+- Prediction (Hate / Not Hate) is returned instantly
+
+This clean separation between frontend, backend, and model makes the system easy to extend and scale.
+---
+
+## 🧰 Tech Stack
+|Layer |	Technology|
+|------|-----------|
+|Backend API	|Flask |
+| ML / NLP|	Python|
+|Model Training|Jupyter Notebook|
+|Frontend	|HTML, CSS, JavaScript|
+|Utilities|	Custom preprocessing & helpers|
+|Deployment|	Render (cloud-hosted)|
 
 ---
 
-## 🛠 Tech Stack
-
-| Component | Technology |
-|-----------|------------|
-| Backend API | Flask |
-| ML Model | Python |  
-| Notebook | Jupyter (`hatespeech.ipynb`) |
-| Utilities | `utils.py` |
-| Dependencies | See `requirements.txt` |
-| Deployment | Render / Heroku / similar |
-
+## 📁 Project Structure
+```sh
+### 📦 Hate-speech
+├── app.py                 # Flask application entry point
+├── hatespeech.ipynb       # Model training & experimentation
+├── models/                # Saved ML model files
+├── static/                # CSS / JavaScript assets
+├── templates/             # HTML templates
+├── utils.py               # Text preprocessing & helpers
+├── requirements.txt       # Python dependencies
+└── README.md              # Project documentation
+```
 ---
 
-## 🧠 How It Works
-
-1. **User inputs text** via the frontend.
-2. **Flask API receives the request** and forwards the text to the model.
-3. **Model predicts** whether the text contains hate speech.
-4. **Prediction is returned** and shown instantly in the browser.
-
-Since hate speech detection involves ambiguous human language, the model was evaluated and achieves approx **94% test accuracy** on the chosen dataset.
-
----
-
-## 📦 Installation
-
-1. Clone the repository  
-   ```bash
-   git clone https://github.com/Mikeal02/Hate-speech.git
-   cd Hate-speech
-   
-2. Create and activate a virtual environment
-```bash
+## 🚀 Getting Started Locally
+1.Clone the repository
+```sh
+git clone https://github.com/Mikeal02/Hate-speech.git
+cd Hate-speech
+```
+2.Create a virtual environment
+```sh
 python3 -m venv venv
 source venv/bin/activate
 ```
 
-3. Install dependencies
-```bash
+3.Install dependencies
+```sh
 pip install -r requirements.txt
 ```
 
-4. Run the Flask app
-```bash
+4.Run the application
+```sh
 python app.py
 ```
 
-5. Open your browser and go to: http://localhost:5000
-
-🧪 Usage Example
-
-Once the app is running in your browser:
-
-Enter any text in the input field.
-
-Click Submit.
-
-The app will display whether the text contains Hate Speech or Not Hate Speech.
-
-This is ideal for content moderation demos or learning how NLP models integrate with web apps.
-```bash
-📁 Project Structure
-📦 Hate-speech
-├── app.py                  # Flask app entry point
-├── hatespeech.ipynb        # Model training / exploration notebook
-├── models/                 # Saved ML models
-├── static/                 # Frontend static files (CSS / JS)
-├── templates/              # HTML templates (Flask)
-├── utils.py                # Utility functions
-├── requirements.txt        # Python dependencies
-└── README.md               # Project documentation
+5.Open in browser
+```sh
+http://localhost:5000
 ```
 
-💡 Future Improvements
+## 🧪 How to Use
 
-Add user authentication + usage tracking
+- Enter any text into the input field
 
-Support multi-language hate speech detection
+- Submit the text
 
-Improve model with transformer-based NLP (BERT / RoBERTa)
+- Instantly receive a classification result
 
-Add API endpoints for batch predictions
+- This setup is ideal for:
 
-Real-time audio speech detection + moderation
+  - NLP learning demos
 
-📜 License
+  - Content moderation prototypes
 
-This project is licensed under the Apache-2.0 License.
-Feel free to use or extend it in your applications.
+  - ML portfolio showcases
+
+---
+
+
+## 📈 Model Performance
+
+- Achieves approximately 94% accuracy on test data
+
+- Evaluated on labeled hate speech datasets
+
+- Designed as a baseline that can be upgraded to transformer models
+
+Note: Hate speech classification is inherently subjective — accuracy reflects dataset alignment, not moral certainty.
+
+🔮 Future Enhancements
+
+🔐 User authentication & request tracking
+
+🌍 Multi-language hate speech detection
+
+🧠 Transformer-based models (BERT / RoBERTa)
+
+📊 Batch prediction API endpoints
+
+🎙️ Audio → text → moderation pipeline
+
+## 📜 License
+
+Licensed under the Apache 2.0 License.
+Free to use, modify, and extend — attribution appreciated.
